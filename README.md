@@ -1,2 +1,1 @@
-# mtc-backend-prod
-python code for MTC
+# This backend repository is for python developers. Last updated by jw
